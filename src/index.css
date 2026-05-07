@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&family=Epilogue:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Epilogue", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-neon: #E0FF00;
+  --color-dark: #0A0A0A;
+  --color-ink: #000000;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans antialiased selection:bg-neon selection:text-black;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display uppercase tracking-tighter;
+  }
+}
+
+.brutalist-border {
+  @apply border-1 border-white/20;
+}
+
+.neon-glow {
+  text-shadow: 0 0 20px rgba(224, 255, 0, 0.4);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-black;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-white/20 hover:bg-neon transition-colors;
+}
